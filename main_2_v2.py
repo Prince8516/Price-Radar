@@ -949,3 +949,21 @@ st.markdown(
     '<div class="pr-footer"><strong>PriceRadar</strong> · Built with Python, Streamlit & Plotly · Clean comparison across E-commerce, Quick Groceries & Cab Fares</div>',
     unsafe_allow_html=True,
 )
+
+
+st.markdown("---")
+with st.expander("About PriceRadar, Contact & Affiliate Disclosure"):
+    st.write(
+        "**About Us:** PriceRadar is a price comparison tool built to help Indian shoppers "
+        "compare live deals across e-commerce and grocery stores."
+    )
+    st.write("**Contact:** princeshukl16@gmail.com *(yahan apni real email daal dena)*")
+    st.caption(
+        "**Affiliate Disclosure:** PriceRadar participates in affiliate programs. "
+        "When you click on links to stores like Amazon or Flipkart and make a purchase, "
+        "we may earn a small commission at no extra cost to you."
+    )
+
+
+
+
